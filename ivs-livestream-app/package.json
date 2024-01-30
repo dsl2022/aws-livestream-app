@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.html",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "build:css": "postcss src/tailwind.css -o src/index.css",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
+    "build:css": "node init && postcss src/tailwind.css -o src/index.css",
     "watch:css": "postcss src/tailwind.css -o src/index.css --watch"
   },
   "dependencies": {
